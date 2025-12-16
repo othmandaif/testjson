@@ -1,0 +1,27 @@
+{
+  "velos": [
+    {
+      "id": 14,
+      "Matricule": "1 A 4321",
+      "Date_derniere_maintenance": "01/06/2025",
+      "Date_prochaine_maintenance": "01/08/2025",
+      "BatterieUtilisee": {
+        "Id": 135,
+        "Capacite": 73,
+        "Numero_serie": "BAT-202",
+        "sante_batterie": 95,
+        "nombre_cycles": 2127,
+        "statut": "En Utilisation"
+      }
+    }
+  ],
+  "techniciens": [
+    { "id": 1, "Nom": "Ali" },
+    { "id": 2, "Nom": "Sara" }
+  ],
+  "batteries": [
+    { "id": 135, "Numero_serie": "BAT-202", "statut": "En Utilisation", "nombre_cycles": 2127 },
+    { "id": 136, "Numero_serie": "BAT-203", "statut": "En Stock", "nombre_cycles": 500 },
+    { "id": 137, "Numero_serie": "BAT-204", "statut": "Retiré", "nombre_cycles": 900 }
+  ]
+}
